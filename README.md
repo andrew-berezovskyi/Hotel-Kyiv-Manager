@@ -1,5 +1,7 @@
 # The Hotel Kyiv Management System
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 The Hotel Kyiv Management System is a Windows desktop application for demonstrating hotel operations. It combines guest and administrator workflows in a Windows Forms interface backed by a local SQLite database.
 
 ## Workflows
@@ -38,4 +40,8 @@ The desktop project targets `net8.0-windows` and uses Windows Forms, SQLite, and
 No automated test project is included. For a local build check, run `dotnet build "hotel management system/HotelManagementSystem.csproj"` on Windows. A basic smoke check is to launch against a disposable database and open administrator setup, the guest room list, and the booking screen with sample data.
 
 - [The Hotel Kyiv showcase](https://github.com/andrew-berezovskyi/Hotel-Kyiv-Showcase) presents the hotel concept in ASP.NET Core MVC.
-- [The Hotel Kyiv download website](https://github.com/andrew-berezovskyi/web-for-hotel-management-system-software) presents the concept and offers a Windows installer. The desktop application's workflows use their own local SQLite database.
+- [The Hotel Kyiv download website](https://github.com/andrew-berezovskyi/Hotel-Kyiv-Portal) presents the concept and offers a Windows installer. The desktop application's workflows use their own local SQLite database.
+
+## License
+
+Andrew Berezovskyi's original application code and documentation are available under the [MIT License](LICENSE). Third-party libraries, templates, trademarks, fonts, and bundled media are outside this grant. In particular, the EPPlus and Bunifu packages keep their own terms. See [Third-party notices](THIRD_PARTY_NOTICES.md) before redistributing the application.
