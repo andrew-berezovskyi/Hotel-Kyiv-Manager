@@ -40,7 +40,7 @@ The desktop project targets `net8.0-windows` and uses Windows Forms, SQLite, and
 No automated test project is included. For a local build check, run `dotnet build "hotel management system/HotelManagementSystem.csproj"` on Windows. A basic smoke check is to launch against a disposable database and open administrator setup, the guest room list, and the booking screen with sample data.
 
 - [The Hotel Kyiv showcase](https://github.com/andrew-berezovskyi/Hotel-Kyiv-Showcase) presents the hotel concept in ASP.NET Core MVC.
-- [The Hotel Kyiv download website](https://github.com/andrew-berezovskyi/web-for-hotel-management-system-software) presents the concept and offers a Windows installer. The desktop application's workflows use their own local SQLite database.
+- [The Hotel Kyiv download website](https://github.com/andrew-berezovskyi/Hotel-Kyiv-Portal) presents the concept and offers a Windows installer. The desktop application's workflows use their own local SQLite database.
 
 ## License
 
